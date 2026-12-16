@@ -528,6 +528,15 @@ import math,sys
 #TODO ------------------------------------------------
 # 5.5 EX 5
 
-s = input().split()
+# s = input().split()
+# rs = iter(s)
+# print(next(rs))
+
+#TODO ------------------------------------------------
+# 5.5 EX 6
+
+inp = input().split()
+s = " ".join(inp)
 rs = iter(s)
-print(next(rs))
+print(next(rs),next(rs),next(rs),next(rs))
+#TODO ------------------------------------------------
