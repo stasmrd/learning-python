@@ -415,20 +415,22 @@ import math,sys
 #         break
 
 #TODO ------------------------------------------------
-# 5.4 | EX 6 | - nerezolvat
+# 5.4 | EX 6 |
 
-s = sys.stdin.readlines()
-lst2D = [list(map(int, x.strip().split())) for x in s]
-matrice = []
-i = -1
-for i,rand in enumerate(lst2D):
-    i += 1
-    if i % 2 != 0:
-        matrice.append(rand)
-    else:
-        matrice.append(list(reversed(rand)))
-    print(*rand, end = ' ')
+# s = sys.stdin.readlines()
+# lst2D = [list(map(int, x.strip().split())) for x in s]
+# matrice = []
+# i = -1
+# for i,rand in enumerate(lst2D):
+#     i += 1
+#     if i % 2 != 0:
+#         matrice.append(rand)
+#     else:
+#         matrice.append(list(reversed(rand)))
+#     print(*rand, end = ' ')
 
+# for rand in matrice:
+#     print(*rand, end=" ")
 
 #TODO ------------------------------------------------
 # 5.4 | EX 7 |
@@ -472,6 +474,16 @@ for i,rand in enumerate(lst2D):
 # print(*inp)
 #TODO ------------------------------------------------
 # 5.4 | EX 11 | - nerezolvat
+# N = int(input())
+# matrix = [
+#     [1, 2, 3, 4, 5],
+#     [16, 17, 18, 19, 6],
+#     [15, 24, 25, 20, 7],
+#     [14, 23, 22, 21, 8],
+#     [13, 12, 11, 10, 9]
+# ]
+# for row in matrix:
+#     print(' '.join(str(num) for num in row))
 
 #TODO ------------------------------------------------
 # 5.4 | EX 12 | - nerezolvat
@@ -506,3 +518,9 @@ for i,rand in enumerate(lst2D):
 # print(result)
 
 #TODO ------------------------------------------------
+# 5.5 EX 4
+
+s = input().split()
+rs = iter(s)
+print(next(rs))
+print(next(rs))
