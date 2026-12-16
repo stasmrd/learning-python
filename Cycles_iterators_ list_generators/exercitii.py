@@ -392,30 +392,43 @@ import math,sys
 # 5.4 | EX 5 |
 
 
-d = input()
-i = 0
-for i in range(len(d)):
-    if not any(c.isalpha() for c in d):
-        if d[0] == "+" and d[1] == '7' and d[2] == "(":
-            if d[3:5].isdigit():
-                if d[6] == ')' and d[10] == '-' and d[13] == '-':
-                    print('ДА')
-                    break
-                else:
-                    print('НЕТ')
-                    break
-            else:
-                print('НЕТ')
-                break
-        else:
-            print('НЕТ')
-            break
-    else:
-        print('НЕТ')
-        break
+# d = input()
+# i = 0
+# for i in range(len(d)):
+#     if not any(c.isalpha() for c in d):
+#         if d[0] == "+" and d[1] == '7' and d[2] == "(":
+#             if d[3:5].isdigit():
+#                 if d[6] == ')' and d[10] == '-' and d[13] == '-':
+#                     print('ДА')
+#                     break
+#                 else:
+#                     print('НЕТ')
+#                     break
+#             else:
+#                 print('НЕТ')
+#                 break
+#         else:
+#             print('НЕТ')
+#             break
+#     else:
+#         print('НЕТ')
+#         break
 
 #TODO ------------------------------------------------
 # 5.4 | EX 6 | - nerezolvat
+
+s = sys.stdin.readlines()
+lst2D = [list(map(int, x.strip().split())) for x in s]
+matrice = []
+i = -1
+for i,rand in enumerate(lst2D):
+    i += 1
+    if i % 2 != 0:
+        matrice.append(rand)
+    else:
+        matrice.append(list(reversed(rand)))
+    print(*rand, end = ' ')
+
 
 #TODO ------------------------------------------------
 # 5.4 | EX 7 |
