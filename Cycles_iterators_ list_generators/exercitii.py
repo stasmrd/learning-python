@@ -520,7 +520,14 @@ import math,sys
 #TODO ------------------------------------------------
 # 5.5 EX 4
 
+# s = input().split()
+# rs = iter(s)
+# print(next(rs))
+# print(next(rs))
+
+#TODO ------------------------------------------------
+# 5.5 EX 5
+
 s = input().split()
 rs = iter(s)
-print(next(rs))
 print(next(rs))
